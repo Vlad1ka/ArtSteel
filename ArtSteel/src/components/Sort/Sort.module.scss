@@ -1,0 +1,174 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: JetBrains;
+    src: url(../../../public/fonts/JetBrainsMono-Regular.ttf);
+}
+
+.sort{
+    width: 426px;
+
+    .label{
+        display: flex;
+
+        b{
+            font-family: JetBrains;
+            font-size: 24px;
+            color: #52595F;
+        }
+        
+
+        p{
+            width: 200px;
+            height: 32px;
+            border: 1px solid #52595F;
+            font-size: 16px;
+            padding: 7px 0 0 12px;
+            font-family: JetBrains;
+            color: #52595F;
+            cursor: pointer;
+            margin: 0 0 0 10px;
+
+            img{
+                position: absolute;
+                margin: 6px 0 0 161px;
+            }
+        }
+    }
+
+    .popup{
+        margin: 0 0 0 226px;
+        position: absolute;
+
+        .list{
+            width: 200px;
+            height: 70px;
+            margin: 5px 0 0 0;
+            
+
+            p{
+                height: 35px;
+                background-color: #52595F;
+                color: #fff;
+                padding: 7px 0 0 12px;
+                font-family: JetBrains;
+
+                &:hover{
+                    background-color: #fff;
+                    color: #52595F;
+                    border: 1px solid #52595F;
+                }
+
+                &.active{
+                    background-color: #fff;
+                    color: #52595F;
+                    border: 1px solid #52595F;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .sort{
+        width: 227px;
+
+        .label{
+
+            b{
+                font-size: 12px;
+            }
+            
+
+            p{
+                width: 100px;
+                height: 16px;
+                font-size: 8px;
+                padding: 3px 0 0 8px;
+                margin: 0 0 0 5px;
+
+                img{
+                    width: 7px;
+                    margin: 3px 0 0 77px;
+                }
+            }
+        }
+
+        .popup{
+            margin: 0 0 0 113px;
+
+            .list{
+                width: 100px;
+                height: 35px;
+                margin: 3px 0 0 0;
+                
+
+                p{
+                    height: 16px;
+                    padding: 3px 0 0 6px;
+                    font-size: 8px;
+
+                    &:hover{
+                        background-color: #fff;
+                        color: #52595F;
+                        border: 1px solid #52595F;
+                    }
+
+                    &.active{
+                        background-color: #fff;
+                        color: #52595F;
+                        border: 1px solid #52595F;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 320px) {
+    .sort{
+        width: 150px;
+
+        .label{
+
+            b{
+                font-size: 8px;
+            }
+            
+
+            p{
+                width: 70px;
+                height: 11px;
+                font-size: 5px;
+                padding: 3px 0 0 4px;
+                margin: 0 0 0 3px;
+
+                img{
+                    width: 5px;
+                    margin: 1px 0 0 55px;
+                }
+            }
+        }
+
+        .popup{
+            margin: 0 0 0 75px;
+
+            .list{
+                width: 70px;
+                height: 24px;
+                margin: 2px 0 0 0;
+                
+
+                p{
+                    height: 12px;
+                    padding: 2px 0 0 4px;
+                    font-size: 5px;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,126 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: JetBrains;
+    src: url(../../../public/fonts/JetBrainsMono-Regular.ttf);
+}
+
+.filter{
+    width: 150px;
+
+    p{
+        color: #52595F;
+        font-family: JetBrains;
+        font-size: 24px;
+    }
+
+    .list{
+        margin: 70px 0 0 0;
+
+        button{
+            width: 150px;
+            height: 50px;
+            color: #fff;
+            background-color: #52595F;
+            font-family: JetBrains;
+            font-size: 20px;
+            cursor: pointer;
+            margin: 35px 0 0 0;
+            border: none;
+
+            &:hover{
+                background-color: #fff;
+                border: 3px solid #52595F;
+                color: #52595F;
+            }
+
+            &.active{
+            background-color: #fff;
+            border: 3px solid #52595F;
+            color: #52595F;
+        }
+        }
+
+        button:nth-of-type(1){
+            margin: 0;
+        }   
+    }
+}
+
+@media (max-width: 768px) {
+    .filter{
+        width: 80px;
+
+        p{
+            font-size: 12px;
+        }
+
+        .list{
+            margin: 37px 0 0 0;
+
+            button{
+                width: 80px;
+                height: 27px;
+                font-size: 10px;
+                margin: 35px 0 0 0;
+
+                &:hover{
+                    background-color: #fff;
+                    border: 2px solid #52595F;
+                    color: #52595F;
+                }
+
+                &.active{
+                background-color: #fff;
+                border: 2px solid #52595F;
+                color: #52595F;
+            }
+            }
+
+            button:nth-of-type(1){
+                margin: 0;
+            }   
+        }
+    }
+}
+
+@media (max-width: 320px) {
+    .filter{
+        width: 50px;
+
+        p{
+            font-size: 8px;
+        }
+
+        .list{
+            margin: 11px 0 0 0;
+
+            button{
+                width: 50px;
+                height: 17px;
+                font-size: 7px;
+                margin: 11px 0 0 0;
+
+                &:hover{
+                    background-color: #fff;
+                    border: 1px solid #52595F;
+                    color: #52595F;
+                }
+
+                &.active{
+                    background-color: #fff;
+                    border: 1px solid #52595F;
+                    color: #52595F;
+                }
+            }
+
+            button:nth-of-type(1){
+                margin: 0;
+            }   
+        }
+    }
+}

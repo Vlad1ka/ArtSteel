@@ -1,0 +1,339 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: JetBrains;
+    src: url(../../../public/fonts/JetBrainsMono-Regular.ttf);
+}
+
+.container{
+    padding: 50px 80px;
+    width: 1440px;
+    margin: 0 auto;
+    background-color: #1F1A18;
+
+
+    .title{
+        width: 135px;
+        font-size: 32px;
+        font-weight: 900;
+        font-family: JetBrains;
+        color: #fff;
+    }
+
+
+    .cards{
+        margin: 35px 0 0 0;
+        border: 1px solid #fff;
+        width: 1280px;
+        padding: 20px 60px 0 40px;
+
+        .card{
+            width: 1180px;
+            height: 112px;
+            margin: 40px 0 0 0;
+            display: flex;
+            // justify-content: space-between;
+            color: #fff;
+            font-family: JetBrains;
+
+            .img{
+                width: 170px;
+                height: 112px;
+            }
+
+            .card_text{
+                width: 200px;
+                margin: 35px 0 0 50px;
+
+                p{
+                    width: 200px;
+                    height: 42px;
+                    font-family: JetBrains;
+                    text-align: center;
+                }
+            }
+
+            .quantity{
+                width: 135px;
+                height: 40px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                font-size: 24px;
+                margin: 38px 0 0 92px;
+            }
+
+            .price{
+                font-size: 24px;
+                margin: 42px 0 0 790px;
+                position: absolute;
+            }
+
+            .delete{
+                margin: 38px 0 0 493px;
+            }
+            
+        }
+    }
+
+    .total{
+        margin: 80px 0 0 0;
+        font-size: 32px;
+        font-family: JetBrains;
+        display: flex;
+        justify-content: space-between;
+
+        p{
+            color: #fff;
+        }
+
+        button{
+            width: 250px;
+            height: 60px;
+            font-family: JetBrains;
+            font-size: 32px;
+            background-color: #52595F;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .container{
+        width: 768px;
+        padding: 50px 135px 0 177px;
+        margin: 0 auto;
+    
+        .text{
+            width: 417px;
+    
+            .title{
+                width: 92px;
+                font-size: 17px;
+
+                img{
+                    width: 15px;
+                }
+            }
+    
+            .clear{
+                width: 90px;
+                font-size: 8px;
+
+                img{
+                    width: 10px;
+                }
+            }
+        }
+    
+        .cards{
+            margin: 15px 0 0 0;
+    
+            .card{
+    
+                hr{
+                    width: 418px;
+                    border: 0.5px solid #F4F4F4;
+                }
+    
+                .card_content{
+                    width: 418px;
+                    margin: 22px 0 0 0;
+    
+                    .img{
+                        width: 50px;
+                        height: 42px;
+                    }
+    
+                    .card_text{
+                        width: 153px;
+    
+                        p:nth-of-type(1){
+                            height: 19px;
+                            font-size: 8px;
+                        }
+    
+                        p:nth-of-type(2){
+                            font-size: 9px;
+                        }  
+                    }
+    
+                    .quantity{
+                        width: 51px;
+                        font-size: 11px;
+
+                        img{
+                            height: 17px;
+                        }
+                    }
+    
+                    .price{
+                        font-size: 11px;
+                        margin: 15px 0 0 0;
+                    }
+    
+                    .delete{
+                        margin: 15px 0 0 0;
+
+                        img{
+                            width: 17px;
+                        }
+                    }
+                }
+            }
+        }
+    
+        .total{
+            margin: 50px 0 0 0;
+            font-size: 11px;
+        }
+    
+        .buttons{
+            margin: 20px 0 0 0;
+    
+            button{
+                width: 105px;
+                height: 27px;
+                border-radius: 15px;
+            }
+    
+            button:nth-of-type(1){
+                border: 0.5px solid #D3D3D3;
+                font-size: 8px;
+                background: none;
+    
+                img{
+                    width: 5px;
+                    margin: 0 10px 0 0;  
+                }
+            }
+    
+            button:nth-of-type(2){
+                font-size: 8px;
+            }
+        }
+    }
+}
+
+@media (max-width: 320px) {
+    .container{
+        width: 320px;
+        padding: 10px 10px 0 10px;
+        margin: 0 auto;
+    
+        .text{
+            width: 300px;
+    
+            .title{
+                width: 64px;
+                font-size: 11px;
+
+                img{
+                    width: 10px;
+                }
+            }
+    
+            .clear{
+                width: 58px;
+                font-size: 5px;
+
+                img{
+                    width: 7px;
+                }
+            }
+        }
+    
+        .cards{
+            margin: 10px 0 0 0;
+    
+            .card{
+    
+                hr{
+                    width: 300px;
+                    border: 0.5px solid #F4F4F4;
+                }
+    
+                .card_content{
+                    width: 300px;
+                    margin: 15px 0 0 0;
+    
+                    .img{
+                        width: 33px;
+                        height: 27px;
+                    }
+    
+                    .card_text{
+                        width: 106px;
+    
+                        p:nth-of-type(1){
+                            height: 14px;
+                            font-size: 6px;
+                        }
+    
+                        p:nth-of-type(2){
+                            font-size: 6px;
+                        }  
+                    }
+    
+                    .quantity{
+                        width: 35px;
+                        font-size: 7px;
+
+                        img{
+                            height: 11px;
+                        }
+                    }
+    
+                    .price{
+                        font-size: 7px;
+                        margin: 10px 0 0 0;
+                    }
+    
+                    .delete{
+                        margin: 5px 0 0 0;
+
+                        img{
+                            width: 11px;
+                        }
+                    }
+                }
+            }
+        }
+    
+        .total{
+            margin: 15px 0 0 0;
+            font-size: 7px;
+        }
+    
+        .buttons{
+            margin: 14px 0 0 0;
+    
+            button{
+                width: 73px;
+                height: 20px;
+                border-radius: 10px;
+            }
+    
+            button:nth-of-type(1){
+                border: 0.5px solid #D3D3D3;
+                font-size: 6px;
+                background: none;
+    
+                img{
+                    width: 4px;
+                    margin: 0 3px 0 0;  
+                }
+            }
+    
+            button:nth-of-type(2){
+                font-size: 6px;
+            }
+        }
+    }
+}
